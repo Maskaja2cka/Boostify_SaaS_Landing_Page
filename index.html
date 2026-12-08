@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Boostify помогает малому бизнесу расти в интернете с помощью ИИ-инструментов для управления соцсетями.">
+  <title>Boostify — автоматизация роста в соцсетях</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <header class="header" id="home">
+    <div class="container header__inner">
+      <a class="logo" href="#home"><img src="img/logo.svg" alt="" width="32" height="32"><span>Boostify</span></a>
+      <input class="burger-input" type="checkbox" id="burger" aria-label="Открыть меню">
+      <label class="burger" for="burger" aria-hidden="true"><span></span></label>
+      <div class="header__menu">
+        <nav aria-label="Основное меню">
+          <ul class="header__nav">
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#features">Возможности</a></li>
+            <li><a href="#faq">Ресурсы</a></li>
+            <li><a href="#contact">Контакты</a></li>
+          </ul>
+        </nav>
+        <div class="header__actions">
+          <a class="btn btn--ghost" href="#start">Войти</a>
+          <a class="btn btn--outline" href="#start">Начать бесплатно</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1 class="gradient-text">Автоматизируйте рост в соцсетях без усилий</h1>
+      <p class="hero__text">Boostify помогает малому бизнесу расти в интернете с помощью ИИ-инструментов для управления соцсетями.</p>
+      <a class="btn btn--primary" href="#pricing"><img src="img/energy.svg" alt="" width="24" height="24" loading="lazy">Попробовать бесплатно</a>
+      <div class="rating">
+        <div class="rating__stars" role="img" aria-label="Оценка 5 из 5"><img src="img/star.svg" alt="" width="24" height="24"><img src="img/star.svg" alt="" width="24" height="24"><img src="img/star.svg" alt="" width="24" height="24"><img src="img/star.svg" alt="" width="24" height="24"><img src="img/star.svg" alt="" width="24" height="24"></div>
+        <p>Более 10 000 отзывов</p>
+      </div>
+      <img class="hero__image" src="img/dashboard.svg" alt="Панель аналитики Boostify" width="1201" height="854">
+    </section>
+
+    <section class="partners container" aria-labelledby="partners-title">
+      <h2 class="gradient-text" id="partners-title">Нам доверяют более 5000 компаний по всему миру</h2>
+      <ul class="partners__list"><li><img src="img/partner-1.svg" alt="Партнёр Logoipsum 1" width="209" height="46" loading="lazy"></li><li><img src="img/partner-2.svg" alt="Партнёр Logoipsum 2" width="209" height="46" loading="lazy"></li><li><img src="img/partner-2.svg" alt="Партнёр Logoipsum 3" width="209" height="46" loading="lazy"></li><li><img src="img/partner-4.svg" alt="Партнёр Logoipsum 4" width="209" height="46" loading="lazy"></li></ul>
+    </section>
+
+    <section class="section container" id="features" aria-labelledby="features-title">
+        <div class="section-title">
+          <p class="section-title__label">Преимущества</p>
+          <h2 class="gradient-text" id="features-title">Почему выбирают Boostify?</h2>
+          <p class="section-title__text">Узнайте, чем Boostify будет полезен вам.</p>
+        </div>
+        <div class="benefits">
+          <ul class="benefits__list">
+            <li class="benefit">
+              <span class="benefit__num" aria-hidden="true">1</span>
+              <div><h3>Автоматизация процессов</h3><p>ИИ сам планирует и улучшает публикации, а вы занимаетесь развитием бизнеса.</p></div>
+            </li>
+            <li class="benefit">
+              <span class="benefit__num" aria-hidden="true">2</span>
+              <div><h3>Полезная аналитика</h3><p>Сразу видно, что работает, а что нет, на нашей панели аналитики.</p></div>
+            </li>
+            <li class="benefit">
+              <span class="benefit__num" aria-hidden="true">3</span>
+              <div><h3>Удобные интеграции</h3><p>Автоматически общайтесь с подписчиками и укрепляйте отношения с ними.</p></div>
+            </li>
+          </ul>
+          <img class="benefits__image" src="img/benefits.svg" alt="Графики и виджеты статистики" width="608" height="413" loading="lazy">
+        </div>
+    </section>
+
+    <section class="section container" aria-labelledby="steps-title">
+        <div class="section-title">
+          <p class="section-title__label">Как это работает</p>
+          <h2 class="gradient-text" id="steps-title">Всего три простых шага</h2>
+          <p class="section-title__text">С Boostify автоматизация проста: выполните эти шаги, чтобы начать.</p>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num" aria-hidden="true">1</span>
+            <img src="img/step-1.svg" alt="Форма входа в аккаунт" width="200" height="200" loading="lazy">
+            <h3>Подключите аккаунты</h3>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">2</span>
+            <img src="img/step-2.svg" alt="Расписание автоматизации" width="200" height="200" loading="lazy">
+            <h3>Настройте расписание</h3>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">3</span>
+            <img src="img/step-3.svg" alt="Список показателей аналитики" width="200" height="200" loading="lazy">
+            <h3>Анализируйте результат</h3>
+          </li>
+        </ol>
+        <div class="center"><a class="btn btn--outline" href="#pricing"><img src="img/energy.svg" alt="" width="24" height="24" loading="lazy">Попробовать бесплатно</a></div>
+    </section>
+
+    <section class="section container" aria-labelledby="reviews-title">
+        <div class="section-title">
+          <p class="section-title__label">Отзывы</p>
+          <h2 class="gradient-text" id="reviews-title">Что говорят наши клиенты</h2>
+          <p class="section-title__text">Узнайте, как Boostify изменил такой же бизнес, как ваш.</p>
+        </div>
+        <ul class="reviews">
+          <li class="review">
+            <figure>
+              <blockquote><p>Boostify всё изменил для нашей платформы. Автоматизация экономит часы каждую неделю, а аналитика в реальном времени помогает быстрее принимать решения. Незаменим для роста.</p></blockquote>
+              <figcaption>
+                <img src="img/author-1.webp" alt="Портрет: Рональд Ричардс" width="70" height="70" loading="lazy">
+                <div><p class="review__name">Рональд Ричардс</p><p class="review__role">Продакт-менеджер в TechGrow</p></div>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="review">
+            <figure>
+              <blockquote><p>Интеграция с нашими инструментами сделала настройку очень простой. Команда стала работать намного продуктивнее, результаты видны уже через пару недель. Советую всем растущим компаниям.</p></blockquote>
+              <figcaption>
+                <img src="img/author-2.webp" alt="Портрет: Роберт Фокс" width="70" height="70" loading="lazy">
+                <div><p class="review__name">Роберт Фокс</p><p class="review__role">Генеральный директор SaaSify</p></div>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="review">
+            <figure>
+              <blockquote><p>Мы пробовали другие платформы, но ни одна не сравнится с Boostify по удобству и гибкости. Это как ещё один сотрудник, который никогда не спит. Обязательно берите!</p></blockquote>
+              <figcaption>
+                <img src="img/author-3.webp" alt="Портрет: Даррелл Стюард" width="70" height="70" loading="lazy">
+                <div><p class="review__name">Даррелл Стюард</p><p class="review__role">Операционный директор CloudSync</p></div>
+              </figcaption>
+            </figure>
+          </li>
+        </ul>
+        <div class="arrows">
+          <button class="arrow" type="button" data-dir="-1" aria-label="Предыдущий отзыв"><img src="img/arrow-left.svg" alt="" width="18" height="18" loading="lazy"></button>
+          <button class="arrow arrow--next" type="button" data-dir="1" aria-label="Следующий отзыв"><img src="img/arrow-right.svg" alt="" width="18" height="18" loading="lazy"></button>
+        </div>
+    </section>
+
+    <section class="section container" id="pricing" aria-labelledby="pricing-title">
+        <div class="section-title">
+          <p class="section-title__label">Тарифы</p>
+          <h2 class="gradient-text" id="pricing-title">Выберите подходящий тариф для бизнеса</h2>
+          <p class="section-title__text">Гибкие цены для компаний любого размера. Расширяйтесь по мере роста.</p>
+        </div>
+        <label class="toggle">Помесячно <input type="checkbox" aria-label="Оплата за год"> За год</label>
+        <div class="plans">
+          <article class="plan">
+            
+            <h3 class="plan__name"><img src="img/plan-basic.svg" alt="" width="32" height="32" loading="lazy">Базовый</h3>
+            <p class="plan__sub">Отличный тариф для старта</p>
+            <p class="plan__price"><strong>$9</strong> /месяц</p>
+            <p class="plan__desc">Для стартапов, которым нужны основные инструменты автоматизации.</p>
+            <ul class="plan__list">
+              <li><img src="img/check.svg" alt="Входит:" width="24" height="24" loading="lazy">Базовая автоматизация</li>
+              <li><img src="img/check.svg" alt="Входит:" width="24" height="24" loading="lazy">5 интеграций</li>
+              <li><img src="img/check.svg" alt="Входит:" width="24" height="24" loading="lazy">Базовые отчёты</li>
+              <li><img src="img/check.svg" alt="Входит:" width="24" height="24" loading="lazy">Поддержка по почте</li>
+              <li class="is-off"><img src="img/cross.svg" alt="Не входит:" width="24" height="24" loading="lazy">Персональный менеджер</li>
+            </ul>
+            <a class="btn btn--primary btn--wide" href="#start">Начать</a>
+          </article>
+          <article class="plan">
+            <p class="plan__badge">Популярный</p>
+            <h3 class="plan__name"><img src="img/plan-pro.svg" alt="" width="32" height="32" loading="lazy">Про</h3>
+            <p class="plan__sub">Идеально для профессионалов!</p>
+            <p class="plan__price"><strong>$29</strong> /месяц</p>
+            <p class="plan__desc">Для растущего бизнеса, которому нужны расширенные функции и поддержка.</p>
+            <ul class="plan__list">
+              <li><img src="img/check.svg" alt="Входит:" width="24" height="24" loading="lazy">Всё из «Базового»</li>
+              <li><img src="img/check.svg" alt="Входит:" width="24" height="24" loading="lazy">Расширенная автоматизация</li>
+              <li><img src="img/check.svg" alt="Входит:" width="24" height="24" loading="lazy">Безлимитные интеграции</li>
+              <li><img src="img/check.svg" alt="Входит:" width="24" height="24" loading="lazy">Расширенные отчёты</li>
+              <li><img src="img/check.svg" alt="Входит:" width="24" height="24" loading="lazy">Приоритетная поддержка</li>
+            </ul>
+            <a class="btn btn--primary btn--wide" href="#start">14 дней бесплатно</a>
+          </article>
+          <article class="plan">
+            
+            <h3 class="plan__name"><img src="img/plan-enterprise.svg" alt="" width="32" height="32" loading="lazy">Корпоративный</h3>
+            <p class="plan__sub">Лучший выбор для крупной компании!</p>
+            <p class="plan__price"><strong>$99</strong> /месяц</p>
+            <p class="plan__desc">Для больших команд, которым нужны решения корпоративного уровня.</p>
+            <ul class="plan__list">
+              <li><img src="img/check.svg" alt="Входит:" width="24" height="24" loading="lazy">Всё из тарифа «Про»</li>
+              <li><img src="img/check.svg" alt="Входит:" width="24" height="24" loading="lazy">Индивидуальная автоматизация</li>
+              <li><img src="img/check.svg" alt="Входит:" width="24" height="24" loading="lazy">Безлимитные интеграции</li>
+              <li><img src="img/check.svg" alt="Входит:" width="24" height="24" loading="lazy">Индивидуальные отчёты</li>
+              <li><img src="img/check.svg" alt="Входит:" width="24" height="24" loading="lazy">Персональный менеджер</li>
+            </ul>
+            <a class="btn btn--primary btn--wide" href="#start">Запросить демо</a>
+          </article>
+        </div>
+    </section>
+
+    <section class="section container" id="faq" aria-labelledby="faq-title">
+        <div class="section-title">
+          <p class="section-title__label">Вопросы и ответы</p>
+          <h2 class="gradient-text" id="faq-title">Есть вопросы? У нас есть ответы</h2>
+          <p class="section-title__text">Быстрые ответы на частые вопросы о Boostify.</p>
+        </div>
+        <div class="faq">
+          <details class="faq__item">
+            <summary><span class="faq__num">01</span><span>Как Boostify помогает бизнесу расти?</span></summary>
+            <p>Boostify планирует публикации и показывает понятную аналитику, поэтому на рутину уходит меньше времени, а на развитие больше.</p>
+          </details>
+          <details class="faq__item">
+            <summary><span class="faq__num">02</span><span>Можно ли отменить подписку в любой момент?</span></summary>
+            <p>Да, подписку можно отменить в любое время в настройках аккаунта.</p>
+          </details>
+          <details class="faq__item">
+            <summary><span class="faq__num">03</span><span>Есть ли бесплатный пробный период?</span></summary>
+            <p>Да, тариф «Про» можно пробовать бесплатно 14 дней.</p>
+          </details>
+        </div>
+    </section>
+
+    <section class="cta" id="start" aria-labelledby="cta-title">
+      <div class="cta__content">
+        <p class="section-title__label">Регистрируйтесь!</p>
+        <h2 class="gradient-text" id="cta-title">Готовы изменить свой SaaS-бизнес?</h2>
+        <p class="cta__text">Зарегистрируйтесь сегодня и сделайте первый шаг к автоматизации роста.</p>
+        <a class="btn btn--outline" href="#pricing"><img src="img/energy.svg" alt="" width="24" height="24" loading="lazy">Попробовать бесплатно</a>
+      </div>
+      <img class="cta__image" src="img/cta.svg" alt="График на панели управления" width="708" height="450" loading="lazy">
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__about">
+          <a class="logo" href="#home"><img src="img/logo.svg" alt="" width="32" height="32"><span>Boostify</span></a>
+          <p>Оставайтесь на связи и узнавайте о новых функциях и советах.</p>
+          <a href="mailto:support@example.com">support@example.com</a>
+        </div>
+        <nav class="footer__col" aria-label="Продукт">
+          <h2>Продукт</h2>
+          <ul><li><a href="#">Автоматизация процессов</a></li><li><a href="#">Полезная аналитика</a></li><li><a href="#">Удобные интеграции</a></li><li><a href="#">ИИ-планирование</a></li><li><a href="#">Рост вовлечённости</a></li></ul>
+        </nav>
+        <nav class="footer__col" aria-label="Компания">
+          <h2>Компания</h2>
+          <ul><li><a href="#">О нас</a></li><li><a href="#">Рассылки</a></li><li><a href="#">Партнёры</a></li><li><a href="#">Карьера</a></li><li><a href="#">Связаться с нами</a></li></ul>
+        </nav>
+        <nav class="footer__col" aria-label="Ресурсы">
+          <h2>Ресурсы</h2>
+          <ul><li><a href="#">Блог</a></li><li><a href="#">Тарифы</a></li><li><a href="#">Частые вопросы</a></li><li><a href="#">События</a></li><li><a href="#">Книги и гайды</a></li></ul>
+        </nav>
+        <nav class="footer__col" aria-label="Мы в соцсетях">
+          <h2>Мы в соцсетях</h2>
+          <ul><li><a href="#">LinkedIn</a></li><li><a href="#">Twitter</a></li><li><a href="#">Instagram</a></li><li><a href="#">Facebook</a></li><li><a href="#">YouTube</a></li></ul>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <ul class="footer__legal"><li><a href="#">Политика конфиденциальности</a></li><li><a href="#">Условия использования</a></li><li><a href="#">Файлы cookie</a></li></ul>
+        <p>© Boostify 2024. Сделано в Framer студией Aplux</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const list = document.querySelector('.reviews');
+    document.querySelectorAll('.arrow').forEach((button) => {
+      button.addEventListener('click', () => {
+        const step = list.firstElementChild.offsetWidth + 24;
+        list.scrollBy({ left: step * button.dataset.dir, behavior: 'smooth' });
+      });
+    });
+    document.querySelectorAll('.header__menu a').forEach((link) => {
+      link.addEventListener('click', () => { document.getElementById('burger').checked = false; });
+    });
+  </script>
+</body>
+</html>
